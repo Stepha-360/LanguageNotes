@@ -1,0 +1,120 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Administrador",
+      "email": "admin@languagenotes.com",
+      "password": "Admin@123",
+      "rol": "admin"
+    },
+    {
+      "id": 2,
+      "nombre": "Prof. Laura Martínez",
+      "email": "profesor@languagenotes.com",
+      "password": "Prof@123",
+      "rol": "profesor"
+    },
+    {
+      "id": 3,
+      "nombre": "Ana Pérez",
+      "email": "ana@example.com",
+      "password": "Est@123",
+      "rol": "estudiante"
+    },
+    {
+      "id": 4,
+      "nombre": "Carlos Gómez",
+      "email": "carlos@example.com",
+      "password": "Est@123",
+      "rol": "estudiante"
+    },
+    {
+      "nombre": "alex",
+      "email": "alex@gmail.com",
+      "password": "Alex123!",
+      "rol": "estudiante",
+      "id": 5
+    }
+  ],
+  "estudiantes": [
+    {
+      "id": 1,
+      "nombre": "Ana Pérez",
+      "idioma": "Inglés",
+      "nivel": "B1",
+      "email": "ana@example.com"
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos Gómez",
+      "idioma": "Francés",
+      "nivel": "A2",
+      "email": "carlos@example.com"
+    },
+    {
+      "id": 3,
+      "nombre": "María López",
+      "idioma": "Alemán",
+      "nivel": "A1",
+      "email": "maria@example.com"
+    }
+  ],
+  "notas": [
+    {
+      "id": 1,
+      "estudianteId": 1,
+      "titulo": "Present Perfect",
+      "contenido": "El Present Perfect se forma con have/has + participio pasado. Se usa para acciones que ocurrieron en un tiempo no especificado o que continúan hasta el presente.",
+      "calificacion": 4.5,
+      "fecha": "2025-05-10"
+    },
+    {
+      "id": 2,
+      "estudianteId": 2,
+      "titulo": "Les articles définis",
+      "contenido": "En francés: le (masculino), la (femenino), les (plural). Se usan delante de sustantivos específicos.",
+      "calificacion": 3.8,
+      "fecha": "2025-05-12"
+    },
+    {
+      "id": 3,
+      "estudianteId": 1,
+      "titulo": "Past Simple vs Present Perfect",
+      "contenido": "Past Simple: acciones terminadas en el pasado con tiempo específico. Present Perfect: experiencia o resultado presente.",
+      "calificacion": 4.2,
+      "fecha": "2025-05-15"
+    }
+  ],
+  "articulos": [
+    {
+      "id": 1,
+      "descripcion": "Naranjas",
+      "precio": 15500,
+      "stock": 100
+    },
+    {
+      "id": 2,
+      "descripcion": "Peras",
+      "precio": 2000,
+      "stock": 25
+    },
+    {
+      "id": 3,
+      "descripcion": "Manzanas",
+      "precio": 5000,
+      "stock": 30
+    },
+    {
+      "id": 4,
+      "descripcion": "Zapote",
+      "precio": 12000,
+      "stock": 100
+    },
+    {
+      "id": 5,
+      "descripcion": "Banano",
+      "precio": 1250,
+      "stock": 150
+    }
+  ]
+}

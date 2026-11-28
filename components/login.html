@@ -1,0 +1,67 @@
+  <div id="login-section" class="login-container">
+    <div class="card login-card">
+      <div class="card-header">
+        <img src="img/Logo LanguageNotes.png" alt="Logo LanguageNotes" class="login-logo-image mb-2">
+      </div>
+      <div class="card-body p-4">
+        <form id="form-login">
+          <h5 class="mb-3">Iniciar Sesión</h5>
+          <div class="mb-3">
+            <label class="form-label" for="login-email">Correo electrónico</label>
+            <input type="email" class="form-control" id="login-email" required
+                   pattern="[^@\s]+@[^@\s]+" title="El correo debe contener @"
+                   placeholder="admin@languagenotes.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="login-password">Contraseña</label>
+            <input type="password" class="form-control" id="login-password" required
+                   placeholder="••••••••">
+          </div>
+          <button type="submit" class="btn btn-primary w-100 mb-3">
+            <i class="bi bi-box-arrow-in-right"></i> Entrar
+          </button>
+          <p class="text-center mb-0">
+            ¿No tienes cuenta?
+            <a href="#" id="link-registro" class="auth-toggle">Regístrate</a>
+          </p>
+        </form>
+
+        <form id="form-register" class="d-none">
+          <h5 class="mb-3">Crear Cuenta</h5>
+          <div class="mb-3">
+            <label class="form-label" for="reg-nombre">Nombre completo</label>
+            <input type="text" class="form-control" id="reg-nombre" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="reg-email">Correo electrónico</label>
+            <input type="email" class="form-control" id="reg-email"
+                   pattern="[^@\s]+@[^@\s]+" title="El correo debe contener @" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="reg-password">Contraseña</label>
+            <input type="password" class="form-control" id="reg-password"
+                   required minlength="5"
+                   pattern="(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{5,}"
+                   title="Mínimo 5 caracteres, incluyendo mayúscula, número y carácter especial">
+          </div>
+          <button type="submit" class="btn btn-success w-100 mb-3">
+            <i class="bi bi-person-plus"></i> Registrarse
+          </button>
+          <p class="text-center mb-0">
+            ¿Ya tienes cuenta?
+            <a href="#" id="link-login" class="auth-toggle">Inicia sesión</a>
+          </p>
+        </form>
+
+        <div id="credenciales-prueba">
+          <hr>
+          <div class="small text-muted text-center">
+            <strong>Credenciales de prueba:</strong><br>
+            Admin: admin@languagenotes.com / Admin@123<br>
+            Profesor: profesor@languagenotes.com / Prof@123<br>
+            Estudiante: ana@example.com / Est@123
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>

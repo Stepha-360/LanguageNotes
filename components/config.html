@@ -1,0 +1,50 @@
+          <section id="section-config" class="section">
+            <h2 class="page-title">Configuración – Gestión de Usuarios</h2>
+            <p class="text-muted">CRUD de usuarios usando <strong>Fetch</strong> (solo Administrador).</p>
+
+            <div class="card mb-4">
+              <div class="card-body">
+                <form id="form-usuario" class="row g-2">
+                  <input type="hidden" id="user-id">
+                  <div class="col-md-3">
+                    <input type="text" class="form-control" id="user-nombre" placeholder="Nombre" required>
+                  </div>
+                  <div class="col-md-3">
+                    <input type="email" class="form-control" id="user-email" placeholder="Email"
+                           pattern="[^@\s]+@[^@\s]+" title="El correo debe contener @" required>
+                  </div>
+                  <div class="col-md-2">
+                    <input type="password" class="form-control" id="user-password" placeholder="Contraseña"
+                           minlength="5"
+                           pattern="(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{5,}"
+                           title="Mínimo 5 caracteres, incluyendo mayúscula, número y carácter especial">
+                  </div>
+                  <div class="col-md-2">
+                    <select class="form-select" id="config-user-rol">
+                      <option value="estudiante">Estudiante</option>
+                      <option value="profesor">Profesor</option>
+                      <option value="admin">Administrador</option>
+                    </select>
+                  </div>
+                  <div class="col-md-2">
+                    <button type="submit" class="btn btn-primary w-100" id="btn-guardar-user">Crear Usuario</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="table table-hover">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Email</th>
+                    <th>Rol</th>
+                    <th>Acciones</th>
+                  </tr>
+                </thead>
+                <tbody id="tabla-usuarios"></tbody>
+              </table>
+            </div>
+          </section>

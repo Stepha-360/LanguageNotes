@@ -1,0 +1,16 @@
+{
+  "name": "language-notes",
+  "version": "1.0.0",
+  "description": "Sistema de Notas de Idiomas - Proyecto Programación WEB UTS",
+  "main": "index.html",
+  "scripts": {
+    "server": "json-server --watch db.json --port 3000",
+    "start": "json-server --watch db.json --port 3000"
+  },
+  "keywords": ["notas", "idiomas", "json-server", "web"],
+  "author": "Estudiantes UTS",
+  "license": "MIT",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}

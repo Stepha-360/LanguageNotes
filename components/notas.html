@@ -1,0 +1,56 @@
+          <section id="section-notas" class="section">
+            <h2 class="page-title">Gestión de Estudiantes y Notas</h2>
+
+            <div class="card mb-4">
+              <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                <span><i class="bi bi-people"></i> Estudiantes</span>
+                <button type="button" class="btn btn-light btn-sm" id="btn-nuevo-estudiante">
+                  <i class="bi bi-plus-lg"></i> Nuevo estudiante
+                </button>
+              </div>
+              <div class="card-body">
+                <div class="table-responsive">
+                  <table class="table table-hover table-sm align-middle">
+                    <thead>
+                      <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Idioma</th>
+                        <th>Nivel</th>
+                        <th>Email</th>
+                        <th>Acciones</th>
+                      </tr>
+                    </thead>
+                    <tbody id="tabla-estudiantes"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header bg-success text-white d-flex justify-content-between align-items-center">
+                <span><i class="bi bi-journal-check"></i> Notas</span>
+                <button type="button" class="btn btn-light btn-sm" id="btn-nueva-nota">
+                  <i class="bi bi-plus-lg"></i> Nueva nota
+                </button>
+              </div>
+              <div class="card-body">
+                <div class="table-responsive">
+                  <table class="table table-hover table-sm align-middle">
+                    <thead>
+                      <tr>
+                        <th>ID</th>
+                        <th>Estudiante</th>
+                        <th>Título</th>
+                        <th>Calificación</th>
+                        <th>Fecha</th>
+                        <th>Contenido</th>
+                        <th>Acciones</th>
+                      </tr>
+                    </thead>
+                    <tbody id="tabla-notas"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </section>

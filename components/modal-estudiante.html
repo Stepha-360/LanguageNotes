@@ -1,0 +1,49 @@
+  <div class="modal fade" id="modalEstudiante" tabindex="-1" aria-labelledby="modalEstudianteLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="modalEstudianteLabel">Estudiante</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <form id="form-estudiante">
+          <div class="modal-body">
+            <input type="hidden" id="est-id">
+            <div class="mb-3">
+              <label class="form-label" for="est-nombre">Nombre</label>
+              <input type="text" class="form-control" id="est-nombre" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="est-idioma">Idioma</label>
+              <select class="form-select" id="est-idioma" required>
+                <option value="">Seleccione</option>
+                <option value="Inglés">Inglés</option>
+                <option value="Francés">Francés</option>
+                <option value="Alemán">Alemán</option>
+                <option value="Italiano">Italiano</option>
+                <option value="Portugués">Portugués</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="est-nivel">Nivel</label>
+              <select class="form-select" id="est-nivel">
+                <option value="A1">A1</option>
+                <option value="A2">A2</option>
+                <option value="B1">B1</option>
+                <option value="B2">B2</option>
+                <option value="C1">C1</option>
+                <option value="C2">C2</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="est-email">Email</label>
+              <input type="email" class="form-control" id="est-email">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="submit" class="btn btn-primary" id="btn-guardar-est">Guardar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>

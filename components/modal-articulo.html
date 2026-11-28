@@ -1,0 +1,30 @@
+  <div id="modalArticulo" class="modal fade" tabindex="-1" aria-labelledby="modalArticuloLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="modalArticuloLabel">Artículo</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="formArticulo">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="descripcion" class="col-form-label">Descripción:</label>
+              <input id="descripcion" type="text" class="form-control" autofocus required>
+            </div>
+            <div class="mb-3">
+              <label for="precio" class="col-form-label">Precio</label>
+              <input id="precio" type="number" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label for="stock" class="col-form-label">Stock</label>
+              <input id="stock" type="number" class="form-control" required>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="submit" class="btn btn-primary">Guardar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>

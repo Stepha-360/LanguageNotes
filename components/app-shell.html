@@ -1,0 +1,57 @@
+  <div id="app-section" class="d-none">
+    <header class="app-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+      <div class="d-flex align-items-center gap-2">
+        <span class="logo d-flex align-items-center">
+          <img src="img/Logo_LanguageNotes_dibujo.png" alt="Logo LanguageNotes" class="header-logo-image">
+          <span>LanguageNotes</span>
+        </span>
+      </div>
+      <div class="user-info text-end">
+        <div>
+          <i class="bi bi-person-circle"></i>
+          <strong id="user-name">Usuario</strong>
+          <span id="user-rol" class="badge ms-1">rol</span>
+        </div>
+        <div class="datetime" id="datetime">Cargando fecha...</div>
+      </div>
+    </header>
+
+    <div class="container-fluid">
+      <div class="row">
+        <nav class="col-md-3 col-lg-2 sidebar">
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <a class="nav-link active" href="#" data-section="inicio"><i class="bi bi-house-door"></i> Inicio</a>
+            </li>
+            <li class="nav-item" id="nav-articulos">
+              <a class="nav-link" href="#" data-section="articulos"><i class="bi bi-journal-text"></i> Artículos</a>
+            </li>
+            <li class="nav-item" id="nav-notas">
+              <a class="nav-link" href="#" data-section="notas"><i class="bi bi-card-checklist"></i> Estudiantes y Notas</a>
+            </li>
+            <li class="nav-item d-none" id="nav-mis-notas">
+              <a class="nav-link" href="#" data-section="mis-notas"><i class="bi bi-journal-check"></i> Mis Notas</a>
+            </li>
+            <li class="nav-item" id="nav-config">
+              <a class="nav-link" href="#" data-section="config"><i class="bi bi-gear"></i> Configuración</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" data-section="password"><i class="bi bi-key"></i> Contraseña</a>
+            </li>
+            <li class="nav-item mt-3">
+              <a class="nav-link text-danger" href="#" id="btn-logout"><i class="bi bi-box-arrow-right"></i> Salir</a>
+            </li>
+          </ul>
+        </nav>
+
+        <main class="col-md-9 col-lg-10 content-area">
+          <div id="section-inicio-slot"></div>
+          <div id="section-articulos-slot"></div>
+          <div id="section-mis-notas-slot"></div>
+          <div id="section-notas-slot"></div>
+          <div id="section-config-slot"></div>
+          <div id="section-password-slot"></div>
+        </main>
+      </div>
+    </div>
+  </div>

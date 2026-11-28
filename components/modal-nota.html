@@ -1,0 +1,43 @@
+  <div class="modal fade" id="modalNota" tabindex="-1" aria-labelledby="modalNotaLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title" id="modalNotaLabel">Nota</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <form id="form-nota">
+          <div class="modal-body">
+            <input type="hidden" id="nota-id">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="nota-estudiante">Estudiante</label>
+                <select class="form-select" id="nota-estudiante" required>
+                  <option value="">Seleccione estudiante</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="nota-titulo">Título</label>
+                <input type="text" class="form-control" id="nota-titulo" required>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label" for="nota-calificacion">Calificación</label>
+                <input type="number" class="form-control" id="nota-calificacion" min="0" max="5" step="0.1">
+              </div>
+              <div class="col-md-4">
+                <label class="form-label" for="nota-fecha">Fecha</label>
+                <input type="date" class="form-control" id="nota-fecha">
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="nota-contenido">Contenido</label>
+                <textarea class="form-control" id="nota-contenido" rows="3"></textarea>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="submit" class="btn btn-success" id="btn-guardar-nota">Guardar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
